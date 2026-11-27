@@ -1,6 +1,0 @@
-name = "islamic-law-center"
-compatibility_date = "2026-11-27"
-
-
-[assets]
-directory = "public"
