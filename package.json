@@ -1,7 +1,0 @@
-{
-  "name": "islamic-law-center",
-  "private": true,
-  "scripts": {
-    "build": "hugo --minify"
-  }
-}
