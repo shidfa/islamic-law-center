@@ -1,0 +1,37 @@
+baseURL = 'https://islamic.lawfa.ir/'
+languageCode = 'fa-ir'
+defaultContentLanguage = 'fa'
+title = 'مرکز مطالعات حقوق اسلامی'
+theme = 'PaperMod'
+
+[params]
+  defaultTheme = 'light'
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = false
+  ShowWordCount = true
+  ShowRssButtonInSectionTermList = true
+  UseHugoToc = true
+  comments = false
+
+  [params.homeInfoParams]
+    Title = "مرکز مطالعات حقوق اسلامی"
+    Content = "پژوهش، تحلیل و انتشار آثار علمی در حوزه حقوق اسلامی"
+
+  [[params.socialIcons]]
+    name = "twitter"
+    url = "https://twitter.com/Jamshidi_7"
+
+  [[params.socialIcons]]
+    name = "telegram"
+    url = "https://t.me/Jamshidi7"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
