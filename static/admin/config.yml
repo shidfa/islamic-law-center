@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: YOUR_USERNAME/islamic-law-center
+  repo: shidfa/islamic-law-center
   branch: main
   base_url: https://islamic.lawfa.ir
   auth_endpoint: /api/auth
