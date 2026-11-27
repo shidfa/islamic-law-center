@@ -1,6 +1,6 @@
 name = "islamic-law-center"
 compatibility_date = "2026-11-27"
-main = "src/index.js"
+
 
 [assets]
 directory = "public"
