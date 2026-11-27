@@ -1,0 +1,32 @@
+backend:
+  name: github
+  repo: YOUR_USERNAME/islamic-law-center
+  branch: main
+  base_url: https://islamic.lawfa.ir
+  auth_endpoint: /api/auth
+
+media_folder: "static/images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "pages"
+    label: "صفحات"
+    files:
+      - label: "صفحه اصلی"
+        name: "home"
+        file: "content/_index.md"
+        fields:
+          - {label: "عنوان", name: "title", widget: "string"}
+          - {label: "توضیح کوتاه", name: "description", widget: "text"}
+          - {label: "متن", name: "body", widget: "markdown"}
+
+  - name: "articles"
+    label: "مقالات و یادداشت‌ها"
+    folder: "content/articles"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "عنوان", name: "title", widget: "string"}
+      - {label: "تاریخ", name: "date", widget: "datetime"}
+      - {label: "خلاصه", name: "summary", widget: "text"}
+      - {label: "متن کامل", name: "body", widget: "markdown"}
