@@ -2,7 +2,7 @@ baseURL = 'https://islamic.lawfa.ir/'
 languageCode = 'fa-ir'
 defaultContentLanguage = 'fa'
 title = 'مرکز مطالعات حقوق اسلامی'
-theme = 'PaperMod'
+
 
 [params]
   defaultTheme = 'light'
