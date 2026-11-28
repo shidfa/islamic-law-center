@@ -30,3 +30,4 @@ collections:
       - {label: "تاریخ", name: "date", widget: "datetime"}
       - {label: "خلاصه", name: "summary", widget: "text"}
       - {label: "متن کامل", name: "body", widget: "markdown"}
+
